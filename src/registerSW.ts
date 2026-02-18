@@ -13,7 +13,7 @@ export function registerServiceWorker(): void {
   window.addEventListener("load", async () => {
     try {
       const registration = await navigator.serviceWorker.register("/sw.js");
-      console.log("✅ Service Worker registrado:", registration.scope);
+      console.log("Service Worker registrado:", registration.scope);
 
       // Detectar actualizaciones del SW
       registration.addEventListener("updatefound", () => {
@@ -21,13 +21,13 @@ export function registerServiceWorker(): void {
         if (newWorker) {
           newWorker.addEventListener("statechange", () => {
             if (newWorker.state === "installed" && navigator.serviceWorker.controller) {
-              console.log("🔄 Nueva versión del Service Worker disponible");
+              console.log("Nueva version del Service Worker disponible");
             }
           });
         }
       });
     } catch (error) {
-      console.error("❌ Error al registrar Service Worker:", error);
+      console.error("Error al registrar Service Worker:", error);
     }
   });
 }

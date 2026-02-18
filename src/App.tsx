@@ -98,7 +98,7 @@ export default function App() {
       {tasks.length > 0 && (
         <div style={styles.actions}>
           <button onClick={clearCompleted} style={styles.clearButton}>
-            🗑️ Limpiar completadas
+            Limpiar completadas
           </button>
         </div>
       )}
@@ -137,10 +137,10 @@ export default function App() {
 
       <footer style={styles.footer}>
         <small style={styles.footerText}>
-          💡 <strong>Tip:</strong> Prueba el modo offline en DevTools → Application → Service Workers
+          <strong>Tip:</strong> Prueba el modo offline en DevTools → Application → Service Workers
         </small>
         <small style={styles.footerText}>
-          🔧 React + Vite + TypeScript | 🐳 Docker + Nginx
+          React + Vite + TypeScript | Docker + Nginx
         </small>
       </footer>
     </div>
